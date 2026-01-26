@@ -100,6 +100,7 @@ with col1:
             "GPT-4",
             "GPT-4o"
         ],
+        index=2,  # Default to GPT-3
         help="Choose a GPT model"
     )
 
