@@ -95,12 +95,12 @@ with col1:
         [
             "GPT-1",
             "GPT-2",
-            "GPT-3",
+            # "GPT-3",  # hidden from the UI; backend mapping kept below
             "ChatGPT (GPT-3.5-turbo)",
             "GPT-4",
             "GPT-4o"
         ],
-        index=2,  # Default to GPT-3
+        index=2,  # Default to ChatGPT (GPT-3.5-turbo)
         help="Choose a GPT model"
     )
 
@@ -216,7 +216,6 @@ with st.sidebar:
 
     - **GPT-1**: Original GPT model (HuggingFace)
     - **GPT-2**: Improved text generation (HuggingFace)
-    - **GPT-3**: davinci-002 model (OpenAI)
     - **ChatGPT**: GPT-3.5-turbo (OpenAI)
     - **GPT-4**: Advanced reasoning (OpenAI)
     - **GPT-4o**: Latest optimized model (OpenAI)
